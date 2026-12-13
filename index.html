@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#dff2ff">
+  <meta name="description" content="Uma calculadora feita com carinho para a Letícia.">
+  <title>Calculadora da Lê 💙</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floating-hearts" aria-hidden="true">
+    <span>♡</span><span>💗</span><span>♡</span><span>💙</span><span>♡</span>
+  </div>
+
+  <main class="page">
+    <header class="welcome">
+      <div class="stitch-badge" aria-hidden="true">
+        <span class="ear ear-left"></span><span class="ear ear-right"></span>
+        <span class="face">🐻‍❄️</span>
+        <span class="heart">💗</span>
+      </div>
+      <p class="eyebrow">um presentinho feito com amor</p>
+      <h1>Calculadora da <span>Lê</span> 💙</h1>
+      <p class="subtitle">Até as continhas ficam mais fofas com você por aqui.</p>
+    </header>
+
+    <section class="calculator" aria-label="Calculadora">
+      <div class="display-wrap">
+        <div class="display-top">
+          <span>💙 sua calculadora</span>
+          <button class="sound-toggle" id="surpriseButton" type="button" title="Uma surpresa para você">🎁</button>
+        </div>
+        <div class="previous" id="previousOperand"></div>
+        <output class="current" id="currentOperand" aria-live="polite">0</output>
+      </div>
+
+      <div class="keys">
+        <button class="key utility" data-action="clear">AC</button>
+        <button class="key utility" data-action="delete" aria-label="Apagar último dígito">⌫</button>
+        <button class="key utility" data-action="percent">%</button>
+        <button class="key operator" data-operation="÷">÷</button>
+
+        <button class="key" data-number="7">7</button>
+        <button class="key" data-number="8">8</button>
+        <button class="key" data-number="9">9</button>
+        <button class="key operator" data-operation="×">×</button>
+
+        <button class="key" data-number="4">4</button>
+        <button class="key" data-number="5">5</button>
+        <button class="key" data-number="6">6</button>
+        <button class="key operator" data-operation="−">−</button>
+
+        <button class="key" data-number="1">1</button>
+        <button class="key" data-number="2">2</button>
+        <button class="key" data-number="3">3</button>
+        <button class="key operator" data-operation="+">+</button>
+
+        <button class="key zero" data-number="0">0</button>
+        <button class="key" data-action="decimal">,</button>
+        <button class="key equals" data-action="equals">=</button>
+      </div>
+      <p class="calculator-note">feito especialmente para você <span>♥</span></p>
+    </section>
+
+    <footer>
+      <p>Um abraço apertado em forma de calculadora. 🥰</p>
+      <button class="love-link" id="loveButton" type="button">Clique aqui se você é muito especial 💌</button>
+    </footer>
+  </main>
+
+  <div class="modal hidden" id="surpriseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="close-modal" id="closeModal" aria-label="Fechar">×</button>
+      <div class="modal-heart">💗</div>
+      <p class="eyebrow">uma mensagem para você</p>
+      <h2 id="modalTitle">Letícia, você é minha momo!</h2>
+      <p id="modalMessage">Não existe palavras que possam descrever o quanto você é especial para mim. Te amo! 💙</p>
+      <button class="modal-ok" id="modalOk">Awn, que fofo! 🥹</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
